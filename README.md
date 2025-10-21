@@ -23,3 +23,22 @@ Make sure you have **Python 3.9+** installed. Then clone the repo and install th
 git clone https://github.com/Tanjiro12931/Silksong-Auto-Plugin-installer.git
 cd Silksong-Auto-Plugin-Installer
 pip install -r requirements.txt
+```
+---
+
+IF YOU CANT RUN THE EXE CORRECTLY RUN THESE COMMANDS DOWN HERE!.
+
+```bash
+pip install zipfile
+```
+```bash
+pip install requests
+```
+```bash
+pip install PyQt6
+```
+```bash
+pip install qtawesome
+```
+
+DISCORD : Tan_12931
